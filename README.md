@@ -6,6 +6,8 @@ The module registers a custom router so the page is served at `/sitemap` without
 
 Product page: [kishansavaliya.com/magento-2-html-sitemap.html](https://kishansavaliya.com/magento-2-html-sitemap.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Sitemap page served at `/sitemap` through a custom router; the same page is also reachable at `/htmlsitemap/index/index`.
