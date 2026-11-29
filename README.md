@@ -173,6 +173,10 @@ What remains after removal: the `exclude_from_html_sitemap` category attribute a
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-html-sitemap/issues](https://github.com/mage2sk/module-html-sitemap/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Screenshots
 
 Admin configuration:
